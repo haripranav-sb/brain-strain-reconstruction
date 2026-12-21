@@ -1,0 +1,11 @@
+/data/*
+!/data/README.md
+/outputs/
+/results/
+*.mat
+*.nii
+*.nii.gz
+*.asv
+*.m~
+.DS_Store
+Thumbs.db
